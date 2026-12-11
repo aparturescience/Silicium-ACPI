@@ -9,6 +9,6 @@
   ASL|Common/SSDT.aml
   ASL|MT6768/APIC.aml
   ASL|MT6768/DBG2.aml
-  ASL|MT6768/DSDT_Minimal.aml
+  ASL|MT6765/Dsdt.aml
   ASL|MT6768/FACP.aml
   ASL|MT6768/GTDT.aml
